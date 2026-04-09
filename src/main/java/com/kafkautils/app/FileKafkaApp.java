@@ -1,4 +1,4 @@
-package com.example.kafka;
+package com.kafkautils.app;
 
 import com.fasterxml.jackson.core.JsonProcessingException;
 import com.fasterxml.jackson.databind.JsonNode;
