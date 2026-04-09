@@ -1,0 +1,2 @@
+{"event":"order.created","orderId":"A-1001","amount":125.50}
+{"event":"payment.received","orderId":"A-1001","status":"SUCCESS"}

@@ -1,0 +1,28 @@
+# Maven / Java build output
+target/
+*.class
+*.jar
+*.war
+*.ear
+
+# Keep source and wrapper files, ignore generated artifacts
+!src/**/*
+!.mvn/**/*
+!mvnw
+!mvnw.cmd
+
+# IDE / editor files
+.idea/
+*.iml
+.vscode/
+
+# OS files
+.DS_Store
+
+# Logs
+*.log
+logs/
+
+# Runtime/local copies
+app.properties.local
+messages.local.txt
